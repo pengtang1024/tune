@@ -94,7 +94,7 @@ dependencies:
   # Window management for desktop
   window_manager: ^0.5.2
 
-  file_picker: ^13.4.0
+  file_picker: ^13.4.1
   # Desktop playback backend: media_kit talks to libmpv directly, so the cache
   # policy (see lib/data/services/mpv_policy.dart) is ours to decide instead of
   # inheriting a wrapper's defaults. The libs below ship the native mpv for each
@@ -102,12 +102,12 @@ dependencies:
   media_kit: ^1.2.6
   media_kit_libs_linux: ^1.2.1
   media_kit_libs_windows_audio: ^1.0.9
-  sqlite3: ^3.8.0
+  sqlite3: ^3.9.2
   sqlite3_flutter_libs: ^0.6.0+eol
   audio_service: ^0.18.19
   # Runtime permissions on Android: notification and media read.
   permission_handler: ^13.0.2
-  sherpa_onnx: ^2.0.1
+  sherpa_onnx: ^2.0.3
 
 # 上游 Buffer.read 无界分配（损坏标签可声明 GB 级帧），本地补丁见
 # vendor/audio_metadata_reader/VENDORED.md。
