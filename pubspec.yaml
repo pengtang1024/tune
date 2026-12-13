@@ -79,7 +79,7 @@ dependencies:
   archive: ^4.7.1
 
   # Routing
-  go_router: ^18.1.4
+  go_router: ^18.1.5
 
   # Path provider
   path_provider: ^2.1.3
@@ -107,7 +107,7 @@ dependencies:
   audio_service: ^0.18.19
   # Runtime permissions on Android: notification and media read.
   permission_handler: ^13.0.2
-  sherpa_onnx: ^2.0.1
+  sherpa_onnx: ^2.0.3
 
 # 上游 Buffer.read 无界分配（损坏标签可声明 GB 级帧），本地补丁见
 # vendor/audio_metadata_reader/VENDORED.md。
