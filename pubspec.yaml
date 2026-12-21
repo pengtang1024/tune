@@ -69,7 +69,7 @@ dependencies:
   dio: ^5.4.0
 
   # RSS parsing for the podcast source
-  xml: ^7.2.0
+  xml: ^7.1.0
   cryptography: ^2.9.0
 
   # Token signing for the Subsonic source
