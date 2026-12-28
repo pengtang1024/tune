@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "1.48.3",
-  "build": 100,
-  "released_at": "2026-12-21T07:17:32Z",
-  "release_url": "https://github.com/pengtang1024/tune/releases/tag/v1.48.3",
-  "notes": "### 变更\n\n- 升级 dart 依赖组：file_picker 13.6.3、go_router 18.2.1、path_provider 2.1.7、sqlite3 3.9.3、permission_handler 13.1.1、sherpa_onnx 2.0.4 及若干传递依赖。\n- xml 保持 7.1.x：xml 7.2.0 要求 Dart 3.14，当前 Flutter 3.47.7 是 Dart 3.13.5。\n\n### 其它\n\n- 无用户可见的界面或播放行为变化。",
+  "version": "1.48.4",
+  "build": 101,
+  "released_at": "2026-12-28T08:22:18Z",
+  "release_url": "https://github.com/pengtang1024/tune/releases/tag/v1.48.4",
+  "notes": "### 变更\n\n- chore(deps): 将 sqlite3 从 3.9.3 升级到 3.9.4（#12）",
   "min_supported": "",
   "assets": {
     "linux-x64": {
-      "url": "https://github.com/pengtang1024/tune/releases/download/v1.48.3/tune-linux-x64-1.48.3.tar.gz",
-      "size": 54849760,
-      "sha256": "d103141c50098791baa51bfa4c99092532e2b4a4bb2f4bfb7235ea32bbe33984"
+      "url": "https://github.com/pengtang1024/tune/releases/download/v1.48.4/tune-linux-x64-1.48.4.tar.gz",
+      "size": 54869941,
+      "sha256": "be5df897a6a44eff8c67b4c49814e106bfb74b9956d133c74c4c83f6ecbdc92e"
     }
   }
 }
