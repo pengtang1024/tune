@@ -9,8 +9,8 @@
   "assets": {
     "linux-x64": {
       "url": "https://github.com/pengtang1024/tune/releases/download/v1.48.4/tune-linux-x64-1.48.4.tar.gz",
-      "size": 54869941,
-      "sha256": "be5df897a6a44eff8c67b4c49814e106bfb74b9956d133c74c4c83f6ecbdc92e"
+      "size": 54868614,
+      "sha256": "dbac4c656cc51d4f84ac52461ffa1443660b146a0ca57211a20e48176b1ad82b"
     }
   }
 }
