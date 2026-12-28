@@ -2,15 +2,15 @@
   "schema": 1,
   "version": "1.48.4",
   "build": 101,
-  "released_at": "2026-12-28T08:15:48Z",
+  "released_at": "2026-12-28T08:22:18Z",
   "release_url": "https://github.com/pengtang1024/tune/releases/tag/v1.48.4",
   "notes": "### 变更\n\n- chore(deps): 将 sqlite3 从 3.9.3 升级到 3.9.4（#12）",
   "min_supported": "",
   "assets": {
     "linux-x64": {
       "url": "https://github.com/pengtang1024/tune/releases/download/v1.48.4/tune-linux-x64-1.48.4.tar.gz",
-      "size": 54869868,
-      "sha256": "563fefe6f875cc8ed71ba3231161277f221bd31d3f8ca48e29c0bdecb32a877a"
+      "size": 54869941,
+      "sha256": "be5df897a6a44eff8c67b4c49814e106bfb74b9956d133c74c4c83f6ecbdc92e"
     }
   }
 }
